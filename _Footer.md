@@ -1,0 +1,1 @@
+https://medium.com/@talitapagani/como-estimar-esforco-desenvolvimento-software-parte-2-c60a60cb01d3
